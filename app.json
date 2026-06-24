@@ -1,0 +1,57 @@
+{
+  "expo": {
+    "name": "Al-Hikmah Navigator",
+    "slug": "al-hikmah-nav",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1B6B3A"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.alhikmah.nav",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Al-Hikmah Navigator needs your location to show you where you are on campus and guide you to your destination.",
+        "NSLocationAlwaysUsageDescription": "Al-Hikmah Navigator needs your location for campus navigation."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1B6B3A"
+      },
+      "package": "com.alhikmah.nav",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow Al-Hikmah Navigator to use your location for campus navigation."
+        }
+      ],
+      "expo-font",
+      "expo-asset"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "a85811d1-1cb3-49f0-853e-0b113ed5450f"
+      }
+    }
+  }
+}
